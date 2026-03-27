@@ -42,6 +42,12 @@
 2. 在 GitHub 仓库设置里开启 Pages：`Settings` -> `Pages` -> `Source` 选择 `GitHub Actions`。
 3. 之后每次 `git push`，都会自动构建并发布网站。
 
+如果部署失败，先检查这三项：
+
+1. `Settings` -> `Pages` -> `Source` 是否已经选择 `GitHub Actions`
+2. `Actions` 页里 `Deploy mdBook to GitHub Pages` 的失败步骤是 `build` 还是 `deploy`
+3. 仓库默认分支是否为 `main` 或 `master`
+
 ## 4) 目录说明
 
 - `src/`：书籍 Markdown 源内容
